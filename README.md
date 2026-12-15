@@ -8,12 +8,10 @@ Ported to the Miyoo Mini, the game also benefits from various upgrades and addit
 
 ## Major Features
 * Numerous enhancements specifically designed for Miyoo Mini devices.
-* Save and load worlds with custom seeds.
-* Quests.
+* Survival and creative worlds with custom seeds
 * Improved world generation featuring ruined structures, dungeons, and loot.
 * A wide variety of mobs.
-* Craft items by hand or at crafting stations.
-* Beds for setting your respawn point.
+* 14 Quests with 2 bosses
 * Tons of unique items.
 *  And much, much more!
 
